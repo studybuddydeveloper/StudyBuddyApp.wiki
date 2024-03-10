@@ -1,0 +1,3 @@
+Welcome to the StudyBuddyApp wiki!
+
+Hi there, thanks for stopping by. My name is Emmanuella, and I am a developer on StudyBuddy. The goal of studybuddy is to build a platform dedicated to connecting college students to come together. Think slack, WhatsApp, and iMessage etc but we go further by adapting all their unique functionalities into one app. This development is ongoing but we hope to launch our beta version very soon.
